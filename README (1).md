@@ -135,7 +135,7 @@ This project demonstrates how physics-based modeling combined with numerical met
 
 ### Author
 
-**Mani Kanta**  
+**Alugonda Shruthik**  
 Petroleum Engineering  
 IIT (ISM) Dhanbad
 
